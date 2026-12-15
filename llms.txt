@@ -22,27 +22,21 @@ Domaće kiflice (oko 30 punjenih, odnosno oko 35 praznih kiflica u kilogramu):
 - Kiflice sa sirom – 1000 RSD/kg
 - Kiflice sa sirom i šunkom – 1200 RSD/kg
 - Kiflice sa kulenom – 1200 RSD/kg
-- Kiflice sa eurokremom – 1100 RSD/kg
-- Kiflice sa džemom od kajsija – 1000 RSD/kg
+- Kiflice sa eurokremom – 1200 RSD/kg
+- Kiflice sa džemom od kajsija – 1200 RSD/kg
 - Prazne kiflice – 900 RSD/kg
 
 Štrudle sa makom (oko 2 štrudle u kilogramu):
 
-- Klasična štrudla sa makom – 900 RSD/kg
-- Štrudla sa makom i višnjama – 1000 RSD/kg
-- Posna štrudla sa makom (bez jaja i mlečnih proizvoda) – 900 RSD/kg
+- Klasična štrudla sa makom – 1200 RSD/kg
+- Štrudla sa makom i višnjama – 1200 RSD/kg
+- Posna štrudla sa makom (bez jaja i mlečnih proizvoda) – 1200 RSD/kg
 
 Štrudle sa orasima (oko 2 štrudle u kilogramu):
 
-- Klasična štrudla sa orasima – 900 RSD/kg
-- Štrudla sa orasima i medom – 1000 RSD/kg
-- Posna štrudla sa orasima (bez jaja i mlečnih proizvoda) – 900 RSD/kg
-
-Paketi i popusti:
-
-- Porodični paket: 2 kg kiflica sa sirom + 2 kg štrudle po izboru – 3600 RSD
-- Slavski paket: 3 kg kiflica + 4 kg štrudli – 6200 RSD
-- Za porudžbine preko 10 kg: 15% popusta na ukupnu cenu
+- Klasična štrudla sa orasima – 1200 RSD/kg
+- Štrudla sa orasima i medom – 1200 RSD/kg
+- Posna štrudla sa orasima (bez jaja i mlečnih proizvoda) – 1200 RSD/kg
 
 Po porudžbini pravimo i torte, kolače i jela domaće kuhinje (cena po dogovoru).
 
@@ -81,7 +75,7 @@ Preporuka je 3–4 kiflice po gostu kada se kiflice služe uz ostalu hranu, odno
 - [Domaće kiflice](https://domaca-hrana.com/domace-kiflice.html): vrste i cene kiflica, tabela „koliko kiflica za slavu“, sastojci i česta pitanja
 - [Štrudle sa makom](https://domaca-hrana.com/strudle-sa-makom.html): vrste, cene, sastojci i česta pitanja
 - [Štrudle sa orasima](https://domaca-hrana.com/strudle-sa-orasima.html): vrste, cene, sastojci i česta pitanja
-- [Cene](https://domaca-hrana.com/cene.html): kompletan cenovnik, paketi, popusti i uslovi dostave
+- [Cene](https://domaca-hrana.com/cene.html): kompletan cenovnik i uslovi dostave
 - [O nama](https://domaca-hrana.com/o-nama.html): porodična priča, način pripreme, kolači i domaća jela po porudžbini
 - [Kontakt](https://domaca-hrana.com/kontakt.html): telefon, email, adresa, radno vreme, kontakt forma i mapa
 
